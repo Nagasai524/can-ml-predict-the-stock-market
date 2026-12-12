@@ -1,0 +1,4 @@
+# Only needed if you regenerate the notebook (tools/build_notebook.py)
+-r requirements.txt
+nbformat>=5.9
+nbconvert>=7.0
